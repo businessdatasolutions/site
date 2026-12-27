@@ -71,3 +71,10 @@ Zet trackingcode tussen `<!-- analytics:start -->` en `<!-- analytics:end -->`. 
 - Een goedkeuring kan tot 30 dagen wachten; daarna verlopen de run en het build-artifact.
 - Wacht er al een run op goedkeuring, dan staat een nieuwere run daarachter in de rij. Is er inmiddels nieuwer werk, wijs dan de oudste af: de nieuwste schuift door en vraagt opnieuw om goedkeuring. Een derde run annuleert de middelste, zodat altijd de nieuwste overblijft.
 - Werk nooit in `businessdatasolutions/site-staging`: elke deploy overschrijft die repo.
+
+## Verwante projecten
+
+Nagegaan op 2026-12-12 over alle mappen in `Projects` en `Documents/HAN`.
+
+- **Merk en bedrijf (BDS, THTX, Bonmon)**: `Projects/brand-project`, `Projects/thtx`, `Projects/bonmon`, `Projects/linkedin`, `Projects/taste-vault`, `Projects/witek-persona`
+  - `brand-project` is het plan om de merkfronten samen te brengen. De fronten zelf: `site` (website Business Data Solutions), `thtx` (website Think Ten X), `bonmon` (product). Ondersteunend materiaal: `linkedin` (posts), `taste-vault` (moodboards), `witek-persona` (persona en cv).
